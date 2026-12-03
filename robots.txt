@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://voraehita25-star.github.io/help-wanted-wiki/sitemap.xml
